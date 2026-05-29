@@ -1,0 +1,24 @@
+[package]
+name = "bank_system"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "bank_system"
+path = "src/lib.rs"
+
+[[bin]]
+name = "utils"
+path = "src/bin/utils.rs"
+
+[[bin]]
+name = "error_demo"
+path = "src/bin/error_demo.rs"
+
+[[bin]]
+name = "analytics_demo"
+path = "src/bin/analytics_demo.rs"
+
+[[example]]
+name = "cli"
+path = "examples/cli.rs"

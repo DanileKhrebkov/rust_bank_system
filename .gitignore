@@ -1,0 +1,36 @@
+# Rust
+/target/
+**/target/
+Cargo.lock
+
+# Результаты тестов
+*.csv
+*.log
+*.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.rs.bk
+
+# Файлы с данными (ваши личные балансы)
+balance.csv
+test_*.csv
+*.csv
+
+# Другие временные файлы
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# Документация
+/docs/
+/target/doc/
+
+# Профили
+*.prof
+*.profraw

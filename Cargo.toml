@@ -1,0 +1,11 @@
+[workspace]
+members = [
+    "bank_system",
+]
+resolver = "2"
+
+[profile.release]
+opt-level = 3
+
+[profile.dev]
+opt-level = 0
